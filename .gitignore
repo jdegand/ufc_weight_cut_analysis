@@ -1,0 +1,35 @@
+# --- Python Virtual Environments & Bytecode ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# --- Jupyter Notebook Checkpoints ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# --- VS Code Local Settings ---
+.vscode/
+*.code-workspace
+
+# --- OS Generated Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Environment Variables & Secrets ---
+.env
+.env.local
+
+# --- Large Data & Temporary Cache ---
+# Ignore large raw cache files from ufcdata-py or temp HTML dumps,
+# while keeping small curated CSVs (like data/raw/csac_weights.csv) tracked.
+data/raw/*.html
+data/raw/*.parquet
+data/processed/*.parquet
+*.tmp
+*.log
